@@ -1,0 +1,86 @@
+* {
+    box-sizing: border-box;
+}
+
+@font-face {
+  font-family: "Balatro";
+  src: url("./fonts/balatro.otf") format("opentype");
+  font-weight: normal;
+  font-style: normal;
+}
+
+
+body {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    background-color: #0f204e ;
+    background-image: url(https://www.transparenttextures.com/patterns/black-linen.png);
+    justify-content: center;
+    color: white;
+    font-family:'Balatro', 'Franklin Gothic Medium', Arial, sans-serif;
+    justify-content: center;
+    min-height: 100vh;
+    font-size: 12px;
+    text-align: center;
+    cursor: url(./artAssets/NoHoverCursor.png), auto; /*The image is a placeholder*/
+    padding: 16px;
+}
+
+h1 {
+    color: white;
+    font-size: 30px;
+}
+
+#tree {
+    display: flex;
+    position: relative;
+    width: fit-content;
+    align-items: center;
+    margin: 16px auto;
+}
+
+#tree.placing {
+    outline: 3px dashed gold;
+}
+ 
+#treeImg {
+    display: block;
+    width: 300px;
+    max-width: 80vw;
+    height: auto;
+}
+
+.outline {
+    background: transparent;
+    color: #546ca1;
+}
+
+.gift {
+    position: absolute;
+    width: 10%;
+    transform: translate(-50%, -50%);
+}
+ 
+.gift:hover {
+    transform: translate(-50%, -50%) scale(1.2);
+}
+ 
+#tree.placing .gift {
+    pointer-events: none;
+}
+
+a, button {
+    cursor: url(./artAssets/HoverCursor.png), pointer;
+}
+
+button {
+    width: 150px;
+    height: 60px;
+    color: white;
+    background-image: url(https://www.transparenttextures.com/patterns/batthern.png);
+    background-color: #893536;
+    border: 10px solid #893536;
+    border-radius: 5px;
+}
