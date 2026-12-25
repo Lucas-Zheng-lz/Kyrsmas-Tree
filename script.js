@@ -42,7 +42,7 @@ function showGift(gift) {
     image.style.top = gift.y + "%";
  
     image.addEventListener("click", function () {
-        readGift.src = gift.picture;
+        readGift.src = "./artAssets/" + gift.picture;
         readMessage.textContent = gift.message;
         readName.textContent = "from " + gift.name;
         readBox.showModal();
@@ -51,7 +51,7 @@ function showGift(gift) {
     tree.appendChild(image);
  
     giftCount = giftCount + 1;
-    count.textContent = "gifts: " + giftCount;
+    count.textContent = "Gingerbread: " + giftCount;
 
 }
 

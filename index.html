@@ -3,16 +3,16 @@
     <head>
         <meta charset="UTF-8">
         <meta name="viewport" content="width=device-width, initial-scale=1">
-        <title>gifting tree!</title>
+        <title>Gingerbread Playhouse</title>
         <link rel="stylesheet" href="main.css">
     </head>
     <body>
-        <h1>Send me a gingerbread man!</h1>
+        <h1>Ship me a Gingerbread</h1>
         <p id="count">0 gingerbread sadge!</p>
         <div id="tree">
-            <img id="treeImg" src = "./artAssets/tree.png" alt="christmas tree"/>
+            <img id="treeImg" src = "./artAssets/Realtree.png" alt="christmas tree"/>
         </div>
-        <p id="hint" hidden>tap the tree where you want your gift!</p>
+        <p id="hint" hidden>Tap the tree where you want your gift!</p>
 
         <dialog id="writeBox">
             <form id="form">
@@ -22,7 +22,7 @@
                 <div id="picker">
                     <label><input type="radio" name="gift" value="gift1.png" checked><img src="./artAssets/gift1.png" alt="Gift 1"></label>
                     <label><input type="radio" name="gift" value="gift2.png"><img src="./artAssets/gift2.png" alt="Gift 2"></label>
-                <label><input type="radio" name="gift" value="gift3.png"><img src="./artAssets/gift3.png" alt="Gift 3"></label>
+                    <label><input type="radio" name="gift" value="gift3.png"><img src="./artAssets/gift3.png" alt="Gift 3"></label>
                 </div>
 
                 <label for="nameInput">your name</label>
@@ -30,21 +30,23 @@
                 
                 <label for="messageInput">your message</label>
                 <textarea id="messageInput" maxlength="200" rows="4" required></textarea>
-
-                <button type="submit">hang gift on tree :D</button>
-                <button type="button" id="formCancel" class="outline">cancel</button>
+                
+                <div class="form_buttons">
+                    <button type="submit">hang gingerbread on tree :D</button>
+                    <button type="button" id="formCancel">cancel</button>
+                </div>
 
             </form>
         </dialog>
 
-        <button id="hangButton">leave me a gingerbread!</button>
-        <button id="cancelButton" class="outline" hidden>cancel :[</button>
+        <button id="hangButton">Leave a Gingerbread</button>
+        <button id="cancelButton" hidden>Cancel :[</button>
 
         <dialog id="readBox">
             <img id="readGift" alt="" width="80">
             <p id="readMessage"></p>
             <p id="readName" class="note"></p>
-            <button id="closeButton" class="outline">close</button>
+            <button id="closeButton">close</button>
         </dialog>
 
         <script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-app-compat.js"></script>
